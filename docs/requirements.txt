@@ -1,1 +1,2 @@
-furo==2011.11.16
+sphinx
+sphinx-rtd-theme
